@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "album:add": "node add-album.mjs"
+    "album:add": "node add-album.mjs",
+    "start": "eleventy",
+    "build": "eleventy"
   },
   "keywords": [],
   "author": "",
