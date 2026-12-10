@@ -1,0 +1,38 @@
+{% set pageTitle = title + ' - ' + site.name %}
+{% if site.name === title %} 
+  {% set pageTitle = title %}
+{% endif %}
+{% set metaDesc = description %}
+
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <title>{{ pageTitle }}</title>
+
+    <meta name="description" content="{{ metaDesc }}">
+
+    <link rel="stylesheet" type="text/css" href="/assets/css/main.css" media="all">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ pageTitle }}">
+    <meta property="og:description" content="{{ metaDesc }}">
+
+    <style>
+
+    </style>
+  </head>
+  <body class="">
+  {% include "layouts/header.njk" %}
+
+    <main class="content">
+      {{ content | safe }}
+    </main>
+
+    {% include "layouts/footer.njk" %}
+  </body>
+</html>

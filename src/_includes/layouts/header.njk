@@ -1,0 +1,11 @@
+<header class="header content">
+  <div class="header-logo">
+    <img src="/assets/images/header-mj.svg">
+  </div>
+  <nav class="header-nav">
+    <a href="/music" class="{% if page.url == '/music/' %}active{% endif %}">Music</a>
+    <a href="/favourites" class="{% if page.url == '/favourites/' %}active{% endif %}">Favourites</a>
+    <a href="/log" class="{% if page.url == '/log/' %}active{% endif %}">Log</a>
+    <a href="/wishlist" class="{% if page.url == '/wishlist/' %}active{% endif %}">Wishlist</a>
+  </nav>
+</header>
